@@ -1,5 +1,7 @@
 # 🏈 Sports Betting Intelligence Dashboard
 
+🔗 **https://app.powerbi.com/view?r=eyJrIjoiYWU4ODk1MGMtMmUwYy00NDIwLWEyNjAtMmEwMGQ5MjljOTJhIiwidCI6IjUyMTdlMGU3LTUzOWQtNDU2My1iMWJmLTdjNmRjZjA3NGY5MSIsImMiOjZ9**
+
 An automated data pipeline and Power BI dashboard tracking live sports betting 
 odds for NFL and college football.
 
